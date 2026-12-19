@@ -14,8 +14,6 @@ std::string_view code_name(ErrorCode code) noexcept {
             return "invalid_argument";
         case ErrorCode::kOutOfRange:
             return "out_of_range";
-        case ErrorCode::kShapeMismatch:
-            return "shape_mismatch";
         case ErrorCode::kNotFound:
             return "not_found";
         case ErrorCode::kAlreadyExists:

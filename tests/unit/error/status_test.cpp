@@ -37,7 +37,6 @@ TEST(StatusTest, FormattedError) {
 TEST(StatusTest, ErrorCodeToString) {
     EXPECT_EQ(to_string(ErrorCode::kInvalidArgument), "invalid_argument");
     EXPECT_EQ(to_string(ErrorCode::kOutOfRange), "out_of_range");
-    EXPECT_EQ(to_string(ErrorCode::kShapeMismatch), "shape_mismatch");
     EXPECT_EQ(to_string(ErrorCode::kIoError), "io_error");
     EXPECT_EQ(to_string(ErrorCode::kInternal), "internal");
 }

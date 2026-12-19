@@ -32,7 +32,7 @@ TEST(EnumNameTest, NamesBaseEnums) {
     EXPECT_EQ(enum_name(ErrorCode::kOk), "kOk");
     EXPECT_EQ(enum_name(ErrorCode::kNotFound), "kNotFound");
     EXPECT_EQ(enum_name(LogLevel::kWarn), "kWarn");
-    EXPECT_EQ(enum_count<ErrorCode>(), 12u);
+    EXPECT_EQ(enum_count<ErrorCode>(), 11u);
 }
 
 TEST(EnumNameTest, ListsAllNamesInDeclarationOrder) {
@@ -40,7 +40,7 @@ TEST(EnumNameTest, ListsAllNamesInDeclarationOrder) {
     ASSERT_EQ(names.size(), enum_count<ErrorCode>());
     EXPECT_EQ(names.front(), "kOk");
     EXPECT_EQ(names[1], "kInvalidArgument");
-    EXPECT_EQ(names[3], "kShapeMismatch");
+    EXPECT_EQ(names[3], "kNotFound");
 
     const auto colors = enum_names<Color>();
     ASSERT_EQ(colors.size(), 3u);

@@ -7,14 +7,13 @@
 
 namespace rookie::base {
 
-// Error codes shared by every repository. Subsystem-specific errors are carried in the
-// Status message or mapped to the closest generic code; new codes are added here only when
-// they are meaningful across repositories.
+// Capability-level error codes shared by every repository. Base defines only generic error
+// capabilities; module/domain-specific error values are defined by the owning module itself
+// and must not be added here.
 enum class ErrorCode {
     kOk = 0,
     kInvalidArgument,
     kOutOfRange,
-    kShapeMismatch,
     kNotFound,
     kAlreadyExists,
     kIoError,
